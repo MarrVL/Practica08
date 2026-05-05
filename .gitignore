@@ -53,3 +53,28 @@ cmake-build-*/
 
 # IntelliJ build output
 out/
+# Antigravity / Agentic IDE Specific
+.agent/
+.agents/
+.gemini/
+*.agymd
+agy-context.json
+
+# Archivos de contexto del agente (opcional, pero recomendado ignorar)
+agents.md
+gemini.md
+artifacts/
+
+# Configuraciones locales y secretos
+.env
+.env.local
+.DS_Store
+.vscode/
+
+# Dependencias
+node_modules/
+venv/
+__pycache__/
+
+# Skills de Agente (si se crean skills locales y no se quieren subir)
+agent/skills/my_skill/
