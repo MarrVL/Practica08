@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PRACTICA08.props" />
+</Project>
