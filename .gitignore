@@ -4,7 +4,8 @@
 [Oo]bj/
 PRACTICA08/bin
 PRACTICA08/obj
-
+*.bin
+*.obj
 # Visual Studio cache/options directory
 .vs/
 
