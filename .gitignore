@@ -1,0 +1,80 @@
+### C#
+# Build results
+[Bb]in/
+[Oo]bj/
+PRACTICA08/bin
+PRACTICA08/obj
+*.bin
+*.obj
+# Visual Studio cache/options directory
+.vs/
+
+# User-specific files
+*.suo
+*.user
+
+# Debug symbols
+*.pdb
+
+# NuGet Packages
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# .NET build artifacts
+artifacts/
+
+# Publish output
+publish/
+
+### Windows
+# Windows thumbnail cache files
+Thumbs.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+### JetBrains
+# JetBrains IDE directory
+.idea/
+
+# CMake build directories
+cmake-build-*/
+
+# File-based project format
+*.iws
+*.iml
+
+# IntelliJ build output
+out/
+# Antigravity / Agentic IDE Specific
+.agent/
+.agents/
+.gemini/
+*.agymd
+agy-context.json
+
+# Archivos de contexto del agente (opcional, pero recomendado ignorar)
+agents.md
+gemini.md
+artifacts/
+
+# Configuraciones locales y secretos
+.env
+.env.local
+.DS_Store
+.vscode/
+
+# Dependencias
+node_modules/
+venv/
+__pycache__/
+
+# Skills de Agente (si se crean skills locales y no se quieren subir)
+agent/skills/my_skill/

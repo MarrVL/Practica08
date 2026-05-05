@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "M:\\TECSUP\\TECSUP CICLO 06\\DESARROLLO DE APLICACIONES EMPRESARIALES\\PRACTICA08\\PRACTICA08\\PRACTICA08.csproj": {}
+    "C:\\Users\\dnils\\RiderProjects\\Practica08\\PRACTICA08\\PRACTICA08.csproj": {}
   },
   "projects": {
-    "M:\\TECSUP\\TECSUP CICLO 06\\DESARROLLO DE APLICACIONES EMPRESARIALES\\PRACTICA08\\PRACTICA08\\PRACTICA08.csproj": {
+    "C:\\Users\\dnils\\RiderProjects\\Practica08\\PRACTICA08\\PRACTICA08.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "M:\\TECSUP\\TECSUP CICLO 06\\DESARROLLO DE APLICACIONES EMPRESARIALES\\PRACTICA08\\PRACTICA08\\PRACTICA08.csproj",
+        "projectUniqueName": "C:\\Users\\dnils\\RiderProjects\\Practica08\\PRACTICA08\\PRACTICA08.csproj",
         "projectName": "PRACTICA08",
-        "projectPath": "M:\\TECSUP\\TECSUP CICLO 06\\DESARROLLO DE APLICACIONES EMPRESARIALES\\PRACTICA08\\PRACTICA08\\PRACTICA08.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "M:\\TECSUP\\TECSUP CICLO 06\\DESARROLLO DE APLICACIONES EMPRESARIALES\\PRACTICA08\\PRACTICA08\\obj\\",
+        "projectPath": "C:\\Users\\dnils\\RiderProjects\\Practica08\\PRACTICA08\\PRACTICA08.csproj",
+        "packagesPath": "C:\\Users\\dnils\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dnils\\RiderProjects\\Practica08\\PRACTICA08\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\dnils\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -103,7 +103,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\user\\.dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Users\\dnils\\.dotnet\\sdk\\8.0.420/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
